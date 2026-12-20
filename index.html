@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DP Global | Official Website</title>
+  <meta name="description" content="DP Global — Delivering reliable business, trade, and global solutions." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand">
+        <span class="brand-mark">DP</span>
+        <span class="brand-name">DP GLOBAL</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">Welcome to DP Global</p>
+      <h1>Trusted Solutions for a Connected World</h1>
+      <p class="hero-subtitle">
+        We deliver modern, dependable, and growth-focused business services designed to help partners and clients thrive globally.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="#services" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div>
+        <p class="section-tag">About Us</p>
+        <h2>Building Lasting Partnerships with Integrity</h2>
+        <p>
+          <strong>DP Global</strong> is founded on a commitment to professionalism, transparent operations, and timely execution. Led by <strong>Dharam Prakash Gautam</strong>, we focus on delivering practical value to every client we serve.
+        </p>
+        <p>
+          Whether you are looking for strategic coordination, trade assistance, or reliable operational support, our team ensures clear communication at every step.
+        </p>
+      </div>
+      <div class="stats-card">
+        <div class="stat">
+          <h3>100%</h3>
+          <p>Commitment to Quality</p>
+        </div>
+        <div class="stat">
+          <h3>24/7</h3>
+          <p>Inquiry Support</p>
+        </div>
+        <div class="stat">
+          <h3>Global</h3>
+          <p>Growth-Oriented Vision</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">What We Do</p>
+        <h2>Core Services</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">🌐</div>
+          <h3>Global Trade &amp; Sourcing</h3>
+          <p>Connecting buyers and suppliers with streamlined sourcing, verification, and coordination.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Business Consulting</h3>
+          <p>Practical operational guidance, documentation support, and growth strategies for modern enterprises.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Client &amp; Partner Support</h3>
+          <p>Dedicated, responsive communication tailored to keep your projects and deliveries moving smoothly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container grid-2">
+      <div>
+        <p class="section-tag">Contact Us</p>
+        <h2>Let's Work Together</h2>
+        <p>Have an inquiry or want to partner with DP Global? Reach out to us directly and we will respond promptly.</p>
+        <div class="contact-details">
+          <p><strong>Founder:</strong> Dharam Prakash Gautam</p>
+          <p><strong>Email:</strong> <a href="mailto:dpglobal.official@gmail.com">dpglobal.official@gmail.com</a></p>
+          <p><strong>Location:</strong> India</p>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> <strong>DP Global</strong>. All rights reserved.</p>
+      <p>Designed for seamless global presence.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
